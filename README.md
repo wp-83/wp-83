@@ -19,5 +19,5 @@
 ## 🚀 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,ts,python,mysql,postgres,tailwind,bootstrap,php,laravel,spring,angular,react,r,flutter,git,github,githubactions,vscode,idea,postman,figma,vercel,redhat&theme=light" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,ts,python,mysql,postgres,tailwind,bootstrap,php,laravel,spring,angular,react,r,flutter,git,github,githubactions,vscode,idea,postman,figma,vercel,redhat,wokwi,platformio&theme=light" />
 </p>
