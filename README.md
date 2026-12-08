@@ -18,6 +18,13 @@
 
 ## 🚀 Tech Stack
 
+
+<h3 align="left">Tech Stack & Tools</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,ts,python,mysql,postgres,tailwind,bootstrap,php,laravel,spring,angular,react,r,flutter,git,github,githubactions,vscode,idea,postman,figma,vercel,redhat,wokwi,platformio&theme=light" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,ts,python,mysql,postgres,tailwind,bootstrap,php,laravel,spring,angular,react,r,flutter,git,github,githubactions,vscode,idea,androidstudio,postman,figma,vercel,redhat&theme=light" />
+  <br/>
+  <img src="https://img.shields.io/badge/Wokwi-00A98F?style=flat-square&logo=wokwi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PlatformIO-F58220?style=flat-square&logo=platformio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white" />
 </p>
+
